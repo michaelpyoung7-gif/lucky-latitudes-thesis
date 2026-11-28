@@ -29,7 +29,6 @@ The script then checks that the data match those used in the thesis (175,408 dat
 
 ## Requirements
 
-- R (tested with R version X.X.X)
 - R packages:
 
 ```r
