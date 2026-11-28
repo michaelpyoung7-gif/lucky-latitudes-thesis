@@ -62,7 +62,7 @@ The cKDE simulations (200 per region, 12 regions) can take a while to run. Key s
 
 If you use this code, please cite the thesis and the archived code:
 
-> Young, Michael P. 2026. Lucky Latitudes and Human Population Expansion: Analysis Code (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> Young, Michael P. 2026. Lucky Latitudes and Human Population Expansion: Analysis Code (Version 1.0.0). Zenodo. [https://doi.org/10.5281/zenodo.24573163]
 
 ## License
 
